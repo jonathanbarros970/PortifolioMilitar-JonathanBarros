@@ -1,19 +1,29 @@
-# Portfólio Militar
+Portfólio Militar
 
 Site em estilo portfólio com resumos de artigos sobre história, estratégia e tecnologia militar.
 Projeto da disciplina de Desenvolvimento Web — UNAMA Parque Shopping.
+Autor: Jonathan de Souza Barros
 
-## Tecnologias
-- HTML5 semântico
-- CSS3 (Flexbox, Grid e media queries)
-- JavaScript (DOM, eventos e validação de formulário)
+Site publicado: https://jonathanbarros970.github.io/PortifolioMilitar-JonathanBarros/
 
-## Estrutura
+Funcionalidades
+
+- Filtro de artigos por categoria
+- Busca de artigos em tempo real
+- Botão "Ler mais" em cada artigo
+- Formulário de contato com validação
+- Menu adaptado para celular
+
+Tecnologias
+- HTML5
+- CSS3
+- JavaScript
+
+Estrutura
 ```
 index.html
 css/style.css
 js/script.js
 ```
 
-## Como abrir
-Baixe o repositório e abra o `index.html` no navegador.
+
