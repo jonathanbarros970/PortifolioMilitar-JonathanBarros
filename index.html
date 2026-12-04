@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio com artigos sobre história e estratégia militar.">
+  <title>Portfólio Militar | Artigos</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <a href="#inicio" class="logo">Portfólio Militar</a>
+      <button id="btn-menu" class="btn-menu" aria-label="Abrir menu">☰</button>
+      <nav id="menu" class="menu">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#artigos">Artigos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="container">
+        <h1>Artigos sobre História e Estratégia Militar</h1>
+        <p>Um espaço para estudar e compartilhar textos sobre batalhas, guerras, táticas e tecnologia de defesa.</p>
+        <a href="#artigos" class="botao">Ver artigos</a>
+      </div>
+    </section>
+
+    <section id="sobre" class="secao">
+      <div class="container">
+        <h2>Sobre mim</h2>
+        <div class="sobre-grade">
+          <div class="sobre-foto" aria-hidden="true">🎖️</div>
+          <div>
+            <p>Olá! Meu nome é <strong>Jonathan de Souza Barros</strong> e sou estudante de Ciência da Computação na UNAMA. Sempre gostei de história militar e resolvi juntar isso com programação neste projeto.</p>
+            <p>Aqui você encontra resumos de artigos sobre temas militares, organizados por categoria.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="artigos" class="secao secao-clara">
+      <div class="container">
+        <h2>Artigos</h2>
+
+        <div class="controles">
+          <input type="search" id="busca" placeholder="Buscar artigo..." aria-label="Buscar artigo">
+          <div class="filtros">
+            <button class="filtro ativo" data-categoria="todos">Todos</button>
+            <button class="filtro" data-categoria="historia">História</button>
+            <button class="filtro" data-categoria="estrategia">Estratégia</button>
+            <button class="filtro" data-categoria="tecnologia">Tecnologia</button>
+          </div>
+        </div>
+
+        <p id="contador" class="contador"></p>
+        <div id="lista-artigos" class="grade-artigos"></div>
+      </div>
+    </section>
+
+    <section id="contato" class="secao">
+      <div class="container">
+        <h2>Contato</h2>
+        <p>Quer sugerir um tema de artigo? Envie uma mensagem.</p>
+
+        <form id="form-contato" class="formulario" novalidate>
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" placeholder="Seu nome">
+          <span class="erro" id="erro-nome"></span>
+
+          <label for="email">E-mail</label>
+          <input type="email" id="email" placeholder="seuemail@exemplo.com">
+          <span class="erro" id="erro-email"></span>
+
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" rows="4" placeholder="Digite sua sugestão"></textarea>
+          <span class="erro" id="erro-mensagem"></span>
+
+          <button type="submit" class="botao">Enviar</button>
+          <p id="sucesso" class="sucesso"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>&copy; <span id="ano"></span> Portfólio Militar — Projeto da UNAMA Parque Shopping - Jonathan de Souza Barros | 04208747</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

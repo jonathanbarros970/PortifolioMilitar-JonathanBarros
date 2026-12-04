@@ -1,0 +1,328 @@
+/* ===== Variáveis de cor ===== */
+:root {
+  --verde-escuro: #2f3b2a;
+  --verde: #4b5d3f;
+  --areia: #e9e4d4;
+  --claro: #f5f3ec;
+  --texto: #222;
+  --destaque: #b8860b;
+}
+
+/* ===== Reset básico ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: var(--texto);
+  background-color: #fff;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* ===== Topo / Menu ===== */
+.topo {
+  background-color: var(--verde-escuro);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.topo-conteudo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+}
+
+.logo {
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-decoration: none;
+}
+
+.menu {
+  display: flex;
+  gap: 20px;
+}
+
+.menu a {
+  color: var(--areia);
+  text-decoration: none;
+}
+
+.menu a:hover {
+  color: var(--destaque);
+}
+
+.btn-menu {
+  display: none;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+/* ===== Hero ===== */
+.hero {
+  background-color: var(--verde);
+  color: #fff;
+  text-align: center;
+  padding: 90px 0;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 0 auto 24px;
+}
+
+.botao {
+  display: inline-block;
+  background-color: var(--destaque);
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.botao:hover {
+  background-color: #946b09;
+}
+
+/* ===== Seções ===== */
+.secao {
+  padding: 60px 0;
+}
+
+.secao-clara {
+  background-color: var(--claro);
+}
+
+.secao h2 {
+  color: var(--verde-escuro);
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+/* ===== Sobre ===== */
+.sobre-grade {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 30px;
+  align-items: center;
+}
+
+.sobre-foto {
+  background-color: var(--areia);
+  border-radius: 8px;
+  font-size: 5rem;
+  text-align: center;
+  padding: 30px;
+}
+
+.sobre-grade p {
+  margin-bottom: 12px;
+}
+
+/* ===== Controles de busca e filtros ===== */
+.controles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+#busca {
+  flex: 1;
+  min-width: 200px;
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filtro {
+  background-color: #fff;
+  border: 1px solid var(--verde);
+  color: var(--verde);
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.filtro:hover,
+.filtro.ativo {
+  background-color: var(--verde);
+  color: #fff;
+}
+
+.contador {
+  margin-bottom: 16px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* ===== Cards de artigos ===== */
+.grade-artigos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-top: 5px solid var(--verde);
+  border-radius: 6px;
+  padding: 20px;
+}
+
+.card .categoria {
+  display: inline-block;
+  background-color: var(--areia);
+  font-size: 0.8rem;
+  padding: 2px 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  margin-bottom: 8px;
+  color: var(--verde-escuro);
+}
+
+.card .extra {
+  display: none;
+  margin-top: 10px;
+}
+
+.card .extra.aberto {
+  display: block;
+}
+
+.card .btn-ler {
+  margin-top: 12px;
+  background: none;
+  border: none;
+  color: var(--destaque);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.vazio {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 30px;
+}
+
+/* ===== Formulário ===== */
+.formulario {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  margin-top: 16px;
+}
+
+.formulario label {
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+.formulario input,
+.formulario textarea {
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.formulario input.invalido,
+.formulario textarea.invalido {
+  border-color: #c0392b;
+}
+
+.erro {
+  color: #c0392b;
+  font-size: 0.85rem;
+  min-height: 1.2em;
+}
+
+.formulario .botao {
+  margin-top: 16px;
+  align-self: flex-start;
+}
+
+.sucesso {
+  color: #2e7d32;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+/* ===== Rodapé ===== */
+.rodape {
+  background-color: var(--verde-escuro);
+  color: var(--areia);
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.9rem;
+}
+
+/* ===== Responsivo (celular) ===== */
+@media (max-width: 700px) {
+  .btn-menu {
+    display: block;
+  }
+
+  .menu {
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: var(--verde-escuro);
+    padding: 16px 5%;
+  }
+
+  .menu.aberto {
+    display: flex;
+  }
+
+  .hero h1 {
+    font-size: 1.7rem;
+  }
+
+  .sobre-grade {
+    grid-template-columns: 1fr;
+  }
+}
